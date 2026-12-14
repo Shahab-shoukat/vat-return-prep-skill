@@ -1,0 +1,35 @@
+date,reference,description,type,vat_code,net,vat
+2026-08-05,CAP-01,Owner capital introduced,sale,OOS,25000.00,0.00
+2026-08-31,S-08-01,Wholesale sales - UK customers,sale,S20,91840.00,18368.00
+2026-08-31,S-08-02,Wholesale sales - export customers,sale,Z,20160.00,0.00
+2026-08-31,S-08-03,Retail sales,sale,S20,59500.00,11900.00
+2026-08-31,S-08-04,Sundry income - exempt,sale,E,1100.00,0.00
+2026-08-31,P-08-01,Stock purchases,purchase,S20,91500.00,18300.00
+2026-08-31,P-08-02,Freight and carriage,purchase,S20,9200.00,1840.00
+2026-08-31,P-08-03,Rent (option to tax),purchase,S20,7500.00,1500.00
+2026-08-31,P-08-04,Utilities,purchase,S20,2400.00,480.00
+2026-08-31,P-08-05,Marketing,purchase,S20,3900.00,780.00
+2026-08-31,P-08-06,Professional fees,purchase,S20,2200.00,440.00
+2026-09-12,P-09-07,Cloud software licence - overseas supplier,purchase,RC,2400.00,480.00
+2026-09-18,P-09-08,Business insurance premium,purchase,E,1800.00,0.00
+2026-09-30,S-09-01,Wholesale sales - UK customers,sale,S20,96760.00,19352.00
+2026-09-30,S-09-02,Wholesale sales - export customers,sale,Z,21240.00,0.00
+2026-09-30,S-09-03,Retail sales,sale,S20,62000.00,12400.00
+2026-09-30,S-09-04,Sundry income - exempt,sale,E,1200.00,0.00
+2026-09-30,P-09-01,Stock purchases,purchase,S20,96000.00,19200.00
+2026-09-30,P-09-02,Freight and carriage,purchase,S20,9800.00,1960.00
+2026-09-30,P-09-03,Rent (option to tax),purchase,S20,7500.00,1500.00
+2026-09-30,P-09-04,Utilities,purchase,S20,2650.00,530.00
+2026-09-30,P-09-05,Marketing,purchase,S20,4100.00,820.00
+2026-09-30,P-09-06,Professional fees,purchase,S20,2200.00,440.00
+2026-10-22,,Equipment repair - invoice reference missing,purchase,S20,750.00,150.00
+2026-10-31,S-10-01,Wholesale sales - UK customers,sale,S20,103730.00,20746.00
+2026-10-31,S-10-02,Wholesale sales - export customers,sale,Z,22770.00,0.00
+2026-10-31,S-10-03,Retail sales,sale,S20,58400.00,11680.00
+2026-10-31,S-10-04,Sundry income - exempt,sale,E,1300.00,0.00
+2026-10-31,P-10-01,Stock purchases,purchase,S20,105300.00,21060.00
+2026-10-31,P-10-02,Freight and carriage,purchase,S20,11900.00,2380.00
+2026-10-31,P-10-03,Rent (option to tax),purchase,S20,7500.00,1500.00
+2026-10-31,P-10-04,Utilities,purchase,S20,3180.00,636.00
+2026-10-31,P-10-05,Marketing,purchase,S20,6950.00,1390.00
+2026-10-31,P-10-06,Professional fees,purchase,S20,2200.00,440.00

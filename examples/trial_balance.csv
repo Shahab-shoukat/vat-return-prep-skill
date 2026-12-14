@@ -1,0 +1,93 @@
+period,account_code,account_name,category,debit,credit
+2026-07,1000,Plant and equipment (net),Fixed assets,402800.00,0.00
+2026-07,1100,Trade debtors,Current assets,79000.00,0.00
+2026-07,1200,Stock,Current assets,59500.00,0.00
+2026-07,1300,Bank current account,Current assets,24000.00,0.00
+2026-07,1400,Prepayments,Current assets,9400.00,0.00
+2026-07,2000,Trade creditors,Current liabilities,0.00,129875.00
+2026-07,2100,VAT control,Current liabilities,0.00,1000.00
+2026-07,2200,Accruals,Current liabilities,0.00,8800.00
+2026-07,2300,PAYE and NI control,Current liabilities,0.00,8100.00
+2026-07,3000,Share capital,Equity,0.00,10000.00
+2026-07,3100,Retained earnings b/f,Equity,0.00,268420.00
+2026-07,4000,Sales - Wholesale,Revenue,0.00,784000.00
+2026-07,4100,Sales - Retail,Revenue,0.00,416500.00
+2026-07,4200,Sundry income (exempt),Revenue,0.00,7700.00
+2026-07,5000,Cost of goods sold,Cost of sales,640500.00,0.00
+2026-07,5100,Freight and carriage,Cost of sales,64400.00,0.00
+2026-07,6000,Wages and salaries,Overheads,218400.00,0.00
+2026-07,6100,Rent and rates,Overheads,52500.00,0.00
+2026-07,6200,Utilities,Overheads,16800.00,0.00
+2026-07,6300,Marketing,Overheads,27300.00,0.00
+2026-07,6400,Professional fees,Overheads,15400.00,0.00
+2026-07,6500,Depreciation,Overheads,23800.00,0.00
+2026-07,6600,Bank charges,Overheads,595.00,0.00
+2026-08,1000,Plant and equipment (net),Fixed assets,399400.00,0.00
+2026-08,1100,Trade debtors,Current assets,81000.00,0.00
+2026-08,1200,Stock,Current assets,60500.00,0.00
+2026-08,1300,Bank current account,Current assets,31200.00,0.00
+2026-08,1400,Prepayments,Current assets,8900.00,0.00
+2026-08,2000,Trade creditors,Current liabilities,0.00,110860.00
+2026-08,2100,VAT control,Current liabilities,0.00,4800.00
+2026-08,2200,Accruals,Current liabilities,0.00,9100.00
+2026-08,2300,PAYE and NI control,Current liabilities,0.00,8100.00
+2026-08,3000,Share capital,Equity,0.00,10000.00
+2026-08,3100,Retained earnings b/f,Equity,0.00,268420.00
+2026-08,4000,Sales - Wholesale,Revenue,0.00,896000.00
+2026-08,4100,Sales - Retail,Revenue,0.00,476000.00
+2026-08,4200,Sundry income (exempt),Revenue,0.00,8800.00
+2026-08,5000,Cost of goods sold,Cost of sales,732000.00,0.00
+2026-08,5100,Freight and carriage,Cost of sales,73600.00,0.00
+2026-08,6000,Wages and salaries,Overheads,249600.00,0.00
+2026-08,6100,Rent and rates,Overheads,60000.00,0.00
+2026-08,6200,Utilities,Overheads,19200.00,0.00
+2026-08,6300,Marketing,Overheads,31200.00,0.00
+2026-08,6400,Professional fees,Overheads,17600.00,0.00
+2026-08,6500,Depreciation,Overheads,27200.00,0.00
+2026-08,6600,Bank charges,Overheads,680.00,0.00
+2026-09,1000,Plant and equipment (net),Fixed assets,396000.00,0.00
+2026-09,1100,Trade debtors,Current assets,84000.00,0.00
+2026-09,1200,Stock,Current assets,62000.00,0.00
+2026-09,1300,Bank current account,Current assets,20000.00,0.00
+2026-09,1400,Prepayments,Current assets,8400.00,0.00
+2026-09,2000,Trade creditors,Current liabilities,0.00,71000.00
+2026-09,2100,VAT control,Current liabilities,0.00,9300.00
+2026-09,2200,Accruals,Current liabilities,0.00,9600.00
+2026-09,2300,PAYE and NI control,Current liabilities,0.00,8100.00
+2026-09,3000,Share capital,Equity,0.00,10000.00
+2026-09,3100,Retained earnings b/f,Equity,0.00,268420.00
+2026-09,4000,Sales - Wholesale,Revenue,0.00,1014000.00
+2026-09,4100,Sales - Retail,Revenue,0.00,538000.00
+2026-09,4200,Sundry income (exempt),Revenue,0.00,10000.00
+2026-09,5000,Cost of goods sold,Cost of sales,828000.00,0.00
+2026-09,5100,Freight and carriage,Cost of sales,83400.00,0.00
+2026-09,6000,Wages and salaries,Overheads,280800.00,0.00
+2026-09,6100,Rent and rates,Overheads,67500.00,0.00
+2026-09,6200,Utilities,Overheads,21850.00,0.00
+2026-09,6300,Marketing,Overheads,35300.00,0.00
+2026-09,6400,Professional fees,Overheads,19800.00,0.00
+2026-09,6500,Depreciation,Overheads,30600.00,0.00
+2026-09,6600,Bank charges,Overheads,770.00,0.00
+2026-10,1000,Plant and equipment (net),Fixed assets,392600.00,0.00
+2026-10,1100,Trade debtors,Current assets,91500.00,0.00
+2026-10,1200,Stock,Current assets,66500.00,0.00
+2026-10,1300,Bank current account,Current assets,27634.10,0.00
+2026-10,1400,Prepayments,Current assets,7900.00,0.00
+2026-10,2000,Trade creditors,Current liabilities,0.00,60754.10
+2026-10,2100,VAT control,Current liabilities,0.00,19100.00
+2026-10,2200,Accruals,Current liabilities,0.00,11300.00
+2026-10,2300,PAYE and NI control,Current liabilities,0.00,8100.00
+2026-10,3000,Share capital,Equity,0.00,10000.00
+2026-10,3100,Retained earnings b/f,Equity,0.00,268420.00
+2026-10,4000,Sales - Wholesale,Revenue,0.00,1140500.00
+2026-10,4100,Sales - Retail,Revenue,0.00,596400.00
+2026-10,4200,Sundry income (exempt),Revenue,0.00,11300.00
+2026-10,5000,Cost of goods sold,Cost of sales,933300.00,0.00
+2026-10,5100,Freight and carriage,Cost of sales,95300.00,0.00
+2026-10,6000,Wages and salaries,Overheads,312000.00,0.00
+2026-10,6100,Rent and rates,Overheads,75000.00,0.00
+2026-10,6200,Utilities,Overheads,25030.00,0.00
+2026-10,6300,Marketing,Overheads,42250.00,0.00
+2026-10,6400,Professional fees,Overheads,22000.00,0.00
+2026-10,6500,Depreciation,Overheads,34000.00,0.00
+2026-10,6600,Bank charges,Overheads,860.00,0.00
